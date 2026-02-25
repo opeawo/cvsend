@@ -1,0 +1,99 @@
+{
+  "welcome": "Welcome back, {{name}}",
+  "quickStats": {
+    "totalViews": "Total Views",
+    "activeLinks": "Active Links",
+    "uploadedCVs": "Uploaded CVs",
+    "avgDuration": "Avg. Duration"
+  },
+  "recentActivity": "Recent Activity",
+  "quickActions": {
+    "title": "Quick Actions",
+    "uploadCV": "Upload New CV",
+    "shareLink": "Share Link",
+    "viewAnalytics": "View Analytics"
+  },
+  "cvList": {
+    "title": "My CVs",
+    "empty": "No CVs uploaded yet",
+    "emptyAction": "Upload your first CV",
+    "uploadNew": "Upload New CV"
+  },
+  "upload": {
+    "title": "Upload CV",
+    "dropzone": "Drag PDF here or click to select",
+    "dropzoneActive": "Drop PDF here...",
+    "maxSize": "Maximum 10 MB, PDF only",
+    "step1": "Upload",
+    "step2": "Preview",
+    "step3": "Configure",
+    "step4": "Publish",
+    "titleLabel": "Title",
+    "titlePlaceholder": "e.g. CV – Senior Developer",
+    "slugLabel": "Link Path",
+    "slugHelp": "Your link will be: cv.de/{{slug}}",
+    "publish": "Publish",
+    "success": "CV Published!",
+    "successMessage": "Your CV is now available at this link:",
+    "copyLink": "Copy Link",
+    "shareVia": "Share via"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "overview": "Overview",
+    "viewsOverTime": "Views Over Time",
+    "timePerPage": "Time Per Page",
+    "topViewers": "Top Viewers",
+    "devices": "Devices",
+    "locations": "Locations",
+    "activityFeed": "Activity Feed",
+    "last7Days": "Last 7 Days",
+    "last30Days": "Last 30 Days",
+    "last90Days": "Last 90 Days"
+  },
+  "shares": {
+    "title": "Shared Links",
+    "createNew": "Create New Link",
+    "createLink": "Create Link",
+    "permissions": "Permissions",
+    "allowDownload": "Allow Download",
+    "watermark": "Watermark",
+    "watermarkText": "Watermark Text",
+    "passwordProtect": "Password Protect",
+    "passwordLabel": "Password",
+    "setExpiry": "Set Expiry Date",
+    "notifyOnView": "Notify on View",
+    "linkCreated": "Link Created!",
+    "revokeConfirm": "Are you sure you want to revoke this link?",
+    "accessMode": "Access Mode",
+    "accessModePublic": "Public",
+    "accessModePublicDesc": "Anyone with the link can access",
+    "accessModeEmail": "Email Required",
+    "accessModeEmailDesc": "Viewers must enter their email address",
+    "accessModePassword": "Password Protected",
+    "accessModePasswordDesc": "Viewers need a password to access",
+    "editLink": "Edit",
+    "saveChanges": "Save changes"
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "name": "Name",
+    "email": "Email",
+    "linkedIn": "LinkedIn Profile",
+    "xing": "Xing Profile",
+    "gdpr": {
+      "title": "Privacy & GDPR",
+      "auditTrail": "Access Log",
+      "exportData": "Export My Data",
+      "deleteAccount": "Delete Account",
+      "deleteWarning": "This action cannot be undone."
+    },
+    "subscription": {
+      "title": "Subscription",
+      "currentPlan": "Current Plan",
+      "upgrade": "Upgrade",
+      "features": "Included Features"
+    }
+  }
+}

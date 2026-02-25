@@ -1,0 +1,45 @@
+{
+  "hero": {
+    "title": "Share your CV.",
+    "titleAccent": "Not as an attachment.",
+    "subtitle": "The link you send instead of a PDF – with full control, analytics, and GDPR compliance built in.",
+    "cta": "Get Started Free",
+    "ctaSecondary": "See Demo"
+  },
+  "features": {
+    "title": "For everyone in the hiring process",
+    "jobseekers": {
+      "title": "For Job Seekers",
+      "description": "Upload your CV once and get a professional link. Track who views it and for how long.",
+      "feature1": "Shareable cv.de/your-name link",
+      "feature2": "Real-time notifications",
+      "feature3": "Update once, current everywhere"
+    },
+    "recruiters": {
+      "title": "For Recruiters",
+      "description": "Access CVs through a clean, professional viewer. No attachments, no inbox clutter.",
+      "feature1": "Professional CV viewer",
+      "feature2": "Timestamped comments",
+      "feature3": "ATS integration"
+    },
+    "agencies": {
+      "title": "For Agencies",
+      "description": "Manage a portfolio of candidate CVs under your agency brand.",
+      "feature1": "CV deck shortlists",
+      "feature2": "Per-candidate analytics",
+      "feature3": "White-label option"
+    }
+  },
+  "demo": {
+    "title": "See it in action",
+    "subtitle": "Interact with a real CV viewer – this is what recruiters experience"
+  },
+  "social": {
+    "title": "Trusted by leading German companies"
+  },
+  "cta": {
+    "title": "Ready to take control of your CV?",
+    "subtitle": "Get started for free. No credit card required.",
+    "button": "Sign Up Now"
+  }
+}

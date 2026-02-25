@@ -1,0 +1,99 @@
+{
+  "welcome": "Willkommen zurück, {{name}}",
+  "quickStats": {
+    "totalViews": "Gesamtaufrufe",
+    "activeLinks": "Aktive Links",
+    "uploadedCVs": "Hochgeladene Lebensläufe",
+    "avgDuration": "Durchschn. Verweildauer"
+  },
+  "recentActivity": "Letzte Aktivität",
+  "quickActions": {
+    "title": "Schnellaktionen",
+    "uploadCV": "Neuen Lebenslauf hochladen",
+    "shareLink": "Link teilen",
+    "viewAnalytics": "Analytik ansehen"
+  },
+  "cvList": {
+    "title": "Meine Lebensläufe",
+    "empty": "Noch keine Lebensläufe hochgeladen",
+    "emptyAction": "Laden Sie Ihren ersten Lebenslauf hoch",
+    "uploadNew": "Neuen Lebenslauf hochladen"
+  },
+  "upload": {
+    "title": "Lebenslauf hochladen",
+    "dropzone": "PDF hierher ziehen oder klicken zum Auswählen",
+    "dropzoneActive": "PDF hier ablegen...",
+    "maxSize": "Maximal 10 MB, nur PDF",
+    "step1": "Hochladen",
+    "step2": "Vorschau",
+    "step3": "Konfigurieren",
+    "step4": "Veröffentlichen",
+    "titleLabel": "Titel",
+    "titlePlaceholder": "z.B. Lebenslauf – Senior Entwickler",
+    "slugLabel": "Link-Pfad",
+    "slugHelp": "Ihr Link wird: cv.de/{{slug}}",
+    "publish": "Veröffentlichen",
+    "success": "Lebenslauf veröffentlicht!",
+    "successMessage": "Ihr Lebenslauf ist jetzt unter folgendem Link erreichbar:",
+    "copyLink": "Link kopieren",
+    "shareVia": "Teilen über"
+  },
+  "analytics": {
+    "title": "Analytik",
+    "overview": "Übersicht",
+    "viewsOverTime": "Aufrufe im Zeitverlauf",
+    "timePerPage": "Verweildauer pro Seite",
+    "topViewers": "Top Betrachter",
+    "devices": "Geräte",
+    "locations": "Standorte",
+    "activityFeed": "Aktivitäten",
+    "last7Days": "Letzte 7 Tage",
+    "last30Days": "Letzte 30 Tage",
+    "last90Days": "Letzte 90 Tage"
+  },
+  "shares": {
+    "title": "Geteilte Links",
+    "createNew": "Neuen Link erstellen",
+    "createLink": "Link erstellen",
+    "permissions": "Berechtigungen",
+    "allowDownload": "Download erlauben",
+    "watermark": "Wasserzeichen",
+    "watermarkText": "Wasserzeichen-Text",
+    "passwordProtect": "Passwortschutz",
+    "passwordLabel": "Passwort",
+    "setExpiry": "Ablaufdatum setzen",
+    "notifyOnView": "Bei Aufruf benachrichtigen",
+    "linkCreated": "Link erstellt!",
+    "revokeConfirm": "Möchten Sie diesen Link wirklich widerrufen?",
+    "accessMode": "Zugangsart",
+    "accessModePublic": "Öffentlich",
+    "accessModePublicDesc": "Jeder mit dem Link kann zugreifen",
+    "accessModeEmail": "E-Mail erforderlich",
+    "accessModeEmailDesc": "Betrachter müssen ihre E-Mail-Adresse eingeben",
+    "accessModePassword": "Passwortgeschützt",
+    "accessModePasswordDesc": "Betrachter benötigen ein Passwort",
+    "editLink": "Bearbeiten",
+    "saveChanges": "Änderungen speichern"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "profile": "Profil",
+    "name": "Name",
+    "email": "E-Mail",
+    "linkedIn": "LinkedIn Profil",
+    "xing": "Xing Profil",
+    "gdpr": {
+      "title": "Datenschutz & DSGVO",
+      "auditTrail": "Zugriffprotokoll",
+      "exportData": "Meine Daten exportieren",
+      "deleteAccount": "Konto löschen",
+      "deleteWarning": "Diese Aktion kann nicht rückgängig gemacht werden."
+    },
+    "subscription": {
+      "title": "Abonnement",
+      "currentPlan": "Aktueller Plan",
+      "upgrade": "Upgrade",
+      "features": "Enthaltene Funktionen"
+    }
+  }
+}

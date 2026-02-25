@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "cvs": "CVs",
+    "analytics": "Analytics",
+    "shares": "Shared Links",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "pricing": "Pricing",
+    "login": "Sign In",
+    "signup": "Sign Up",
+    "logout": "Sign Out",
+    "profile": "Profile",
+    "privacy": "Privacy",
+    "subscription": "Subscription",
+    "recruiter": "Recruiter",
+    "agency": "Agency"
+  },
+  "actions": {
+    "upload": "Upload",
+    "share": "Share",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "download": "Download",
+    "preview": "Preview",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search",
+    "filter": "Filter",
+    "create": "Create",
+    "revoke": "Revoke",
+    "getStartedFree": "Get Started Free"
+  },
+  "status": {
+    "active": "Active",
+    "draft": "Draft",
+    "archived": "Archived",
+    "expired": "Expired"
+  },
+  "common": {
+    "page": "Page",
+    "of": "of",
+    "views": "Views",
+    "noData": "No data available",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "impressum": "Imprint",
+    "datenschutz": "Privacy Policy",
+    "language": "Language"
+  }
+}

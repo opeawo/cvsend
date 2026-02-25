@@ -1,0 +1,45 @@
+{
+  "hero": {
+    "title": "Teilen Sie Ihren Lebenslauf.",
+    "titleAccent": "Nicht als Anhang.",
+    "subtitle": "Der Link, den Sie statt eines PDFs senden – mit voller Kontrolle, Analytik und DSGVO-Konformität.",
+    "cta": "Kostenlos starten",
+    "ctaSecondary": "Demo ansehen"
+  },
+  "features": {
+    "title": "Für jeden im Bewerbungsprozess",
+    "jobseekers": {
+      "title": "Für Bewerber",
+      "description": "Laden Sie Ihren Lebenslauf einmal hoch und erhalten Sie einen professionellen Link. Verfolgen Sie, wer ihn ansieht und wie lange.",
+      "feature1": "Teilbarer cv.de/ihr-name Link",
+      "feature2": "Echtzeit-Benachrichtigungen",
+      "feature3": "Einmal aktualisieren, überall aktuell"
+    },
+    "recruiters": {
+      "title": "Für Recruiter",
+      "description": "Greifen Sie auf Lebensläufe über einen sauberen, professionellen Viewer zu. Keine Anhänge, kein Posteingangs-Chaos.",
+      "feature1": "Professioneller CV-Viewer",
+      "feature2": "Kommentare mit Zeitstempel",
+      "feature3": "ATS-Integration"
+    },
+    "agencies": {
+      "title": "Für Agenturen",
+      "description": "Verwalten Sie ein Portfolio von Kandidaten-Lebensläufen unter Ihrer Agenturmarke.",
+      "feature1": "CV-Deck Shortlists",
+      "feature2": "Pro-Kandidat Analytik",
+      "feature3": "White-Label Option"
+    }
+  },
+  "demo": {
+    "title": "Sehen Sie es in Aktion",
+    "subtitle": "Interagieren Sie mit einem echten CV-Viewer – so erleben es Recruiter"
+  },
+  "social": {
+    "title": "Vertraut von führenden deutschen Unternehmen"
+  },
+  "cta": {
+    "title": "Bereit, die Kontrolle über Ihren Lebenslauf zu übernehmen?",
+    "subtitle": "Kostenlos starten. Keine Kreditkarte erforderlich.",
+    "button": "Jetzt registrieren"
+  }
+}

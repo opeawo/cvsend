@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "dashboard": "Dashboard",
+    "cvs": "Lebensläufe",
+    "analytics": "Analytik",
+    "shares": "Freigaben",
+    "notifications": "Benachrichtigungen",
+    "settings": "Einstellungen",
+    "pricing": "Preise",
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "logout": "Abmelden",
+    "profile": "Profil",
+    "privacy": "Datenschutz",
+    "subscription": "Abonnement",
+    "recruiter": "Recruiter",
+    "agency": "Agentur"
+  },
+  "actions": {
+    "upload": "Hochladen",
+    "share": "Teilen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "copy": "Kopieren",
+    "copied": "Kopiert!",
+    "download": "Herunterladen",
+    "preview": "Vorschau",
+    "close": "Schließen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "create": "Erstellen",
+    "revoke": "Widerrufen",
+    "getStartedFree": "Kostenlos starten"
+  },
+  "status": {
+    "active": "Aktiv",
+    "draft": "Entwurf",
+    "archived": "Archiviert",
+    "expired": "Abgelaufen"
+  },
+  "common": {
+    "page": "Seite",
+    "of": "von",
+    "views": "Aufrufe",
+    "noData": "Keine Daten vorhanden",
+    "loading": "Wird geladen...",
+    "error": "Ein Fehler ist aufgetreten",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz",
+    "language": "Sprache"
+  }
+}

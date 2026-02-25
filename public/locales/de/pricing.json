@@ -1,0 +1,36 @@
+{
+  "title": "Einfache, transparente Preise",
+  "subtitle": "Wählen Sie den Plan, der zu Ihnen passt",
+  "monthly": "/ Monat",
+  "free": {
+    "name": "Kostenlos",
+    "price": "0",
+    "description": "Perfekt zum Einstieg",
+    "features": ["1 Lebenslauf", "Grundlegender Link", "5 Aufrufe/Monat", "CV.de Branding"],
+    "cta": "Kostenlos starten"
+  },
+  "professional": {
+    "name": "Professional",
+    "price": "9,99",
+    "description": "Für aktive Bewerber",
+    "features": ["Unbegrenzte Lebensläufe", "Analytik & Benachrichtigungen", "Wasserzeichen & Passwortschutz", "Benutzerdefinierte Links", "Prioritäts-Support"],
+    "cta": "Professional wählen",
+    "popular": "Beliebt"
+  },
+  "agency": {
+    "name": "Agentur",
+    "price": "29,99",
+    "description": "Für Personalvermittlungen",
+    "features": ["Alles aus Professional", "CV-Deck Shortlists", "White-Label Branding", "ATS-Integration", "Team-Verwaltung", "API-Zugang"],
+    "cta": "Agentur wählen"
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen",
+    "q1": "Kann ich jederzeit kündigen?",
+    "a1": "Ja, Sie können Ihr Abonnement jederzeit kündigen. Es läuft bis zum Ende des Abrechnungszeitraums weiter.",
+    "q2": "Gibt es eine Testphase?",
+    "a2": "Der kostenlose Plan ist unbegrenzt. Professional können Sie 14 Tage kostenlos testen.",
+    "q3": "Sind meine Daten sicher?",
+    "a3": "Ja, wir sind DSGVO-konform. Alle Daten werden in Deutschland gehostet und verschlüsselt."
+  }
+}
